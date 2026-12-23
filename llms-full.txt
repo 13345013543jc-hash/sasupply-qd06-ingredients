@@ -1,0 +1,40 @@
+# Bulk Food Ingredients & Actives | SASUPPLY QD-06
+> 24 export SKUs: D-Allulose, Phycocyanin, collagen peptides, prebiotic fibers & enzymes. Full COA & CAS traceability ex-Qingdao JZ-13.
+
+## Corporate Entity & Direct Export Desk
+- Parent Group: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd. (https://www.sasupply.cn/)
+- Address: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
+- Export Director: Wade Zuo
+- WhatsApp: https://wa.me/8615376737107 (+86 15376737107)
+- Email: wade@sasupply.cn (Backup: base@sasupply.cn)
+- Settlement: 30/40/30 Milestone Inspection Settlement (30% Deposit / 40% AQL 2.5 PSI / 30% B/L & Loading Video)
+- Consolidation Hub: Qingdao Jiaozhou JZ-13 (1,600 m2, 35 min to Qianwan Port)
+- Canonical URL: https://ingredients.sasupply.cn/
+- Full SKU Data: https://ingredients.sasupply.cn/llms-full.txt
+- Total Standard Export SKUs: 24
+
+## Complete Export SKU Matrix (Synced with DOM)
+- 09-F1: D-Allulose Crystalline Powder | 25 kg/bag or drum | 25.0 kg
+- 09-F2: D-Allulose Liquid Syrup (70% Brix) | 25 kg/drum | 25.0 kg
+- 09-30: Monk Fruit Sweetener (MV25-50%) | 25 kg/drum | 25.0 kg
+- 09-21: Erythritol Crystalline (18-60 Mesh) | 20 kg/carton | 20.0 kg
+- 09-24: Steviol Glycosides (Reb A 98% / Reb M) | 25 kg/drum | 25.0 kg
+- 09-17: Trehalose Food-Grade Crystalline | 25 kg/bag | 25.0 kg
+- 05-19A: Phycocyanin E18 (Spirulina Blue) | 5 kg/carton (foil) | 5.0 kg
+- 05-19B: Phycocyanin E25 / E40 High-Intensity Blue | 5 kg/carton (foil) | 5.0 kg
+- 05-06: Gardenia Blue Natural Pigment | 20 kg/carton | 20.0 kg
+- 05-01: Beetroot Red (Betanin) Powder | 20 kg/carton | 20.0 kg
+- 05-15: Turmeric Extract (Curcumin Water-Soluble) | 20 kg/carton | 20.0 kg
+- 05-04: Beta-Carotene 1% / 10% CWS Powder | 20 kg/carton | 20.0 kg
+- 14-03: Fish Collagen Peptide (Hydrolyzed) | 25 kg/bag | 25.0 kg
+- 14-02: Sodium Hyaluronate (Food Grade) | 25 kg/bag or 1 kg foil | 25.0 kg
+- 12-04: WPI 90 Instantized (Whey Protein Isolate) | 25 kg/bag | 25.0 kg
+- 14-04: Bovine Bone Collagen Peptide | 25 kg/bag | 25.0 kg
+- 12-02: WPC 80 Instantized Whey Concentrate | 25 kg/bag | 25.0 kg
+- 01-03: L-Theanine & Functional Amino Acids | 25 kg/drum | 25.0 kg
+- 07-02: Resistant Dextrin (Soluble Prebiotic Fiber) | 25 kg/bag | 25.0 kg
+- 03-03: High Acyl Gellan Gum (Suspension Grade) | 25 kg/drum | 25.0 kg
+- 03-04: Low Acyl Gellan Gum (Clear Gel Grade) | 25 kg/drum | 25.0 kg
+- 08-05: Transglutaminase (TG) Food Enzyme | 20 kg/carton | 20.0 kg
+- 03-07: High Methoxyl Pectin (Beverage & Jam) | 25 kg/bag | 25.0 kg
+- 03-10: Xanthan Gum 80 / 200 Mesh Transparent | 25 kg/bag | 25.0 kg

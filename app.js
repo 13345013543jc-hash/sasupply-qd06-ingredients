@@ -38,7 +38,7 @@
   const PRESETS = {
     flagship: { '09-F1': 40, '05-19A': 10, '09-F2': 1 },
     beverage: { '09-F1': 120, '09-F2': 40, '05-19A': 20, '07-02': 40, '03-03': 12 },
-    fcl20: { '09-F1': 320, '09-21': 140, '07-02': 160, '14-03': 80, '12-04': 40, '05-19A': 40, '03-03': 20 },
+    fcl20: { '09-F1': 300, '09-21': 130, '07-02': 150, '14-03': 75, '12-04': 40, '05-19A': 40, '03-03': 20 },
     clear: {}
   };
 
@@ -83,12 +83,29 @@
 
   function hydrateLazyMedia() {
     const mobile = isMobilePortrait();
-    document.querySelectorAll('img[data-src]').forEach(img => {
-      const target = mobile && img.dataset.msrc ? img.dataset.msrc : img.dataset.src;
-      if (img.getAttribute('src') !== target) img.setAttribute('src', target);
+    const els = Array.from(document.querySelectorAll('img[data-src], source[data-srcset]'));
+    let chain = Promise.resolve();
+    els.forEach(el => {
+      chain = chain.then(() => new Promise(res => {
+        if (el.tagName === 'SOURCE' && el.dataset.srcset) {
+          el.setAttribute('srcset', el.dataset.srcset);
+          el.removeAttribute('data-srcset');
+          return res();
+        }
+        const target = mobile && el.dataset.msrc ? el.dataset.msrc : el.dataset.src;
+        if (!target || el.getAttribute('src') === target) return res();
+        el.setAttribute('src', target);
+        el.removeAttribute('data-src');
+        const done = () => { if (el.decode) el.decode().then(res).catch(res); else res(); };
+        if (el.complete && el.naturalWidth > 0) done();
+        else { el.addEventListener('load', done, { once: true }); el.addEventListener('error', res, { once: true }); }
+      }));
     });
   }
-  window.addEventListener('load', () => setTimeout(hydrateLazyMedia, 80));
+  window.addEventListener('load', () => {
+    if ('requestIdleCallback' in window) requestIdleCallback(() => hydrateLazyMedia(), { timeout: 1200 });
+    else setTimeout(hydrateLazyMedia, 400);
+  }, { once: true });
   window.addEventListener('resize', hydrateLazyMedia);
 
   function easeTheatrical(t) {
@@ -461,7 +478,7 @@
     const p18 = Math.round((t.mt / 18.0) * 100);
     const p20 = Math.round((t.mt / 20.0) * 100);
     document.getElementById('fill20Txt').textContent = pPal + '%';
-    document.getElementById('fill40Txt').textContent = p18 + '%';
+    document.getElementById('fill40Txt').textContent = (state.mode === 'slipsheet' ? p20 : p18) + '%';
     document.getElementById('fillHqTxt').textContent = p20 + '%';
     document.getElementById('fill20Bar').style.width = Math.min(100, pPal) + '%';
     document.getElementById('fill40Bar').style.width = Math.min(100, p18) + '%';
