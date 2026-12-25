@@ -1,14 +1,28 @@
-# Bulk Food Ingredients & Actives | SASUPPLY QD-06
-> 24 export SKUs: D-Allulose, Phycocyanin, collagen peptides, prebiotic fibers & enzymes. Full COA & CAS traceability ex-Qingdao JZ-13.
+# SASUPPLY QD-06 Functional Food Ingredients
+> Bulk D-Allulose (CAS 551-68-8), Phycocyanin E18-E40, collagen peptides, fibers and gums. Batch COA, Non-GMO dossiers, 1kg samples to 20MT FCL FOB Qingdao.
 
-## Corporate Entity & Direct Export Desk
-- Parent Group: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd. (https://www.sasupply.cn/)
-- Address: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
-- Export Director: Wade Zuo
-- WhatsApp: https://wa.me/8615376737107 (+86 15376737107)
-- Email: wade@sasupply.cn (Backup: base@sasupply.cn)
-- Settlement: 30/40/30 Milestone Inspection Settlement (30% Deposit / 40% AQL 2.5 PSI / 30% B/L & Loading Video)
-- Consolidation Hub: Qingdao Jiaozhou JZ-13 (1,600 m2, 35 min to Qianwan Port)
-- Canonical URL: https://ingredients.sasupply.cn/
-- Full SKU Data: https://ingredients.sasupply.cn/llms-full.txt
-- Total Standard Export SKUs: 24
+## Corporate Entity & Direct Export Contact
+- Legal Entity: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.
+- Headquarters: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
+- Export Director: Wade Zuo | WhatsApp: +86 15376737107 | Email: wade@sasupply.cn (Backup: base@sasupply.cn)
+- Parent Portal: https://www.sasupply.cn/
+- Consolidation & Settlement: 30/40/30 AQL 2.5 milestone settlement via Qingdao Jiaozhou JZ-13 (1,600 m2, ~35 min to Qingdao Qianwan Port)
+
+## 4 Flagship Product Lines
+- CAT 09 Rare Sugars & Zero-Calorie Sweeteners (6 Core SKUs): Non-GMO Crystalline D-Allulose (09-F1, CAS 551-68-8, >=99.0%), D-Allulose Liquid Syrup 70% Brix (09-F2, CAS 551-68-8), Monk Fruit Sweetener MV25-50% (09-30, CAS 88901-36-4), Erythritol Crystalline 18-60 Mesh (09-21, CAS 149-32-6, >=99.5%), Steviol Glycosides Reb A 98% / Reb M (09-24, CAS 58543-16-1), and Food-Grade Crystalline Trehalose (09-17, CAS 6138-23-4)
+- CAT 05 Clean-Label Natural Colors & Botanical Pigments (6 Core SKUs): 100% Water-Soluble Spirulina Phycocyanin E18 (05-19A, CAS 11016-15-2, E10% 618nm >= 180, 80 Mesh) & High-Intensity E25/E40 (05-19B, CAS 11016-15-2, E10% 618nm 250-400), Gardenia Blue (05-06, CAS 106441-42-3), Beetroot Red Betanin (05-01, CAS 7659-95-2), Water-Soluble Turmeric Curcumin (05-15, CAS 458-37-7), and Beta-Carotene 1% / 10% CWS Powder (05-04, CAS 7235-40-7)
+- CAT 12 & 14 Bio-Active Peptides, Amino Acids & Dairy Proteins (6 Core SKUs): Hydrolyzed Fish Collagen Peptide (14-03, CAS 9064-67-9, Protein >=90%), Bio-Fermented Food-Grade Sodium Hyaluronate (14-02, CAS 9067-32-7, >=95%, Multi-MW), Instantized WPI 90 Whey Protein Isolate (12-04, Protein >=90%), Bovine Bone Collagen Peptide (14-04, Protein >=90%, 2,000-3,000 Da), Instantized WPC 80 Whey Concentrate (12-02, Protein >=80%), and L-Theanine / 29 Functional Amino Acids (01-03, CAS 3081-61-6, >=99.0%)
+- CAT 03, 07 & 08 Prebiotic Fibers, Hydrocolloids & Food Enzymes (6 Core SKUs): Resistant Dextrin Soluble Prebiotic Fiber (07-02, CAS 9004-53-9, 85-90% soluble fiber), High Acyl Gellan Gum Suspension Grade (03-03, CAS 71010-52-1), Low Acyl Gellan Gum Clear Gel Grade (03-04, CAS 71010-52-1), Transglutaminase TG Food Enzyme 100 U/g (08-05, CAS 80146-85-6), High Methoxyl Pectin (03-07, CAS 9000-69-5), and Xanthan Gum 80 / 200 Mesh Transparent (03-10, CAS 11138-66-2) - within a 288-SKU / 14-category full-port catalog
+
+## Verified Standards & Quality Control
+- CAS Registry Number traceability across export SKUs (including CAS 551-68-8, 88901-36-4, 149-32-6, 58543-16-1, 6138-23-4, 11016-15-2, 106441-42-3, 7659-95-2, 458-37-7, 7235-40-7, 9064-67-9, 9067-32-7, 3081-61-6, 9004-53-9, 71010-52-1, 80146-85-6, 9000-69-5, 11138-66-2)
+- Lot-Specific Batch COA (Certificate of Analysis) covering HPLC assay purity, UV-Vis E10% (618nm) color value, moisture, heavy metals, and total plate count microbiology
+- Non-GMO Statements, Allergen Declarations, and Safety Data Sheets (SDS) issued per export shipment (Note: Halal/Kosher appears only as an optional RFQ notes placeholder in index.html line 410 - zero certificate numbers claimed, keep strictly unhallucinated)
+- ISPM-15 Heat-Treated Euro Pallet export compliance and Food-Grade Double PE / Aluminum-Foil Barrier inner liner standards
+- AQL 2.5 Resident Pre-Shipment Inspection (PSI) and physical Batch Retention Sampling protocol at Qingdao Jiaozhou JZ-13 Hub
+
+## Technical Procurement & FCL Insights
+- https://ingredients.sasupply.cn/insights/
+- https://ingredients.sasupply.cn/insights/d-allulose-phycocyanin-bulk-spec-guide/
+- https://ingredients.sasupply.cn/insights/food-ingredients-coa-hplc-618nm-qc-dossier/
+- https://ingredients.sasupply.cn/insights/20gp-bulk-food-ingredients-fcl-loading-guide/

@@ -818,3 +818,6 @@ dialog.workbench-dialog::backdrop {
 }
 
 @media (max-width: 480px) { .giant-word { font-size: clamp(2.05rem, 10.8vw, 3.2rem) !important; letter-spacing: -0.02em !important; } }
+
+.beat-inline-link{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;transition:opacity .18s ease;}
+.beat-inline-link:hover{opacity:.82;}
