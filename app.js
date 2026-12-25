@@ -1,3 +1,4 @@
+const __yieldToMain = () => (globalThis.scheduler && typeof globalThis.scheduler.yield === "function") ? globalThis.scheduler.yield() : new Promise((r) => setTimeout(r, 0));
 (() => {
   'use strict';
 
@@ -98,7 +99,7 @@
         el.removeAttribute('data-src');
         const done = () => { if (el.decode) el.decode().then(res).catch(res); else res(); };
         if (el.complete && el.naturalWidth > 0) done();
-        else { el.addEventListener('load', done, { once: true }); el.addEventListener('error', res, { once: true }); }
+        else { el.addEventListener('load', () => { if (typeof el.decode === 'function') el.decode().then(done).catch(done); else done(); }, { once: true }); el.addEventListener('error', res, { once: true }); }
       }));
     });
   }
@@ -363,7 +364,10 @@
   });
   dialogs.forEach(dlg => {
     dlg.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', () => dlg.close()));
-    dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+    let _od = false;
+    const _out = (ev) => { const r = dlg.getBoundingClientRect(); return ev.clientX < r.left || ev.clientX > r.right || ev.clientY < r.top || ev.clientY > r.bottom; };
+    dlg.addEventListener('pointerdown', (e) => { _od = (e.target === dlg) && _out(e); });
+    dlg.addEventListener('pointerup', (e) => { if (_od && e.target === dlg && _out(e)) dlg.close(); _od = false; });
     dlg.addEventListener('close', updateDialogLock);
   });
   document.getElementById('jumpToBom').addEventListener('click', () => {
@@ -429,16 +433,16 @@
     tbody.innerHTML = filtered.map(s => {
       const q = state.qty[s.id] || 0;
       return `<tr>
-        <td><code>${s.id}</code></td>
+        <th scope="row"><code>${s.id}</code></th>
         <td><strong>${s.name}</strong><div class="sku-sub">${s.spec}</div></td>
         <td>${s.packLabel}</td>
         <td>${s.kg} kg</td>
         <td>${s.moq}</td>
         <td>
           <div class="qty-ctrl">
-            <button type="button" data-step="-5" data-sku="${s.id}" aria-label="Decrease packs">-</button>
+            <button type="button" data-step="-5" data-sku="${s.id}" aria-label="Decrease ${s.id} packs">-</button>
             <input type="number" min="0" step="1" value="${q}" data-qty="${s.id}" aria-label="Packs for ${s.id}" />
-            <button type="button" data-step="5" data-sku="${s.id}" aria-label="Increase packs">+</button>
+            <button type="button" data-step="5" data-sku="${s.id}" aria-label="Increase ${s.id} packs">+</button>
           </div>
         </td>
       </tr>`;
@@ -545,3 +549,5 @@
   renderAllData();
   renderStage(0);
 })();
+
+;(function(){if('onscrollend' in window){window.addEventListener('scrollend',function(){document.documentElement.dataset.scrollState='idle';},{passive:true});}})();
